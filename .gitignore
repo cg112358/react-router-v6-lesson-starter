@@ -40,3 +40,4 @@ bun.lockb
 *.css text eol=lf
 *.json text eol=lf
 
+yarn.lock

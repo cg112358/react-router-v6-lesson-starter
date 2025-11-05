@@ -9,7 +9,7 @@ export default function Profile () {
   
   // use loggedIn to return a Navigate
   if (!loggedIn) {
-    return <Navigate to="/sign-up" replace={true} />
+    return <Navigate to="/sign-up" />
   }
   return (
     <main>
